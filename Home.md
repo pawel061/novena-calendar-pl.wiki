@@ -1,10 +1,10 @@
 Welcome to the novena-calendar-pl wiki!
 
-**Background**
-An aid for anyone undertaking the 54 day Novena of Our Lady of Pompei
-The supplied code will create daily events on your Google Calendar
-Each day contains the daily prayers along with a daily youtube video link
-Prayers and Video links are in Polish and from Series Langusta na palmie (so customize as needed)
+**Background**<br><br>
+An aid for anyone undertaking the 54 day Novena of Our Lady of Pompei<br>
+The supplied code will create daily events on your Google Calendar<br>
+Each day contains the daily prayers along with a daily youtube video link<br>
+Prayers and Video links are in Polish and from Series Langusta na palmie (so customize as needed)<br>
 
 So put on your spiritual hiking boots and get climbing!
 
